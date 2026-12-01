@@ -1,0 +1,10 @@
+[package]
+name = "aoc2026"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+
+[profile.release]
+debug = "line-tables-only" # readable profiler output

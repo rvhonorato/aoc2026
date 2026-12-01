@@ -1,0 +1,4 @@
+/target
+
+# Advent of Code asks people not to publish puzzle inputs.
+/input*.txt
